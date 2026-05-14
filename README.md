@@ -1,6 +1,6 @@
 # 👋🏾 Hi, I'm Sammy  
 
-🚀 **DevSecOps & Robotics Engineer** | 💡 **Finance Enthusiast**
+🚀 **DevOps & Robotics Engineer** | 💡 **Finance Enthusiast**
 
 I work at the intersection of **technology, security, and automation** by building resilient systems, streamlining developer workflows, and applying robotics principles to solve real-world challenges.
 
