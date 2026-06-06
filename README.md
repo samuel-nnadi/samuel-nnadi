@@ -1,6 +1,6 @@
 # 👋🏾 Hi, I'm Sammy  
 
-🚀 **DevOps & Robotics Engineer** | 💡 **Finance Enthusiast**
+🚀 **DevOps & Robotics Engineer** | 💡 **Finance & Security Enthusiast**
 
 I work at the intersection of **technology, security, and automation** by building resilient systems, streamlining developer workflows, and applying robotics principles to solve real-world challenges.
 
@@ -10,7 +10,7 @@ I work at the intersection of **technology, security, and automation** by buildi
 
 - **Languages**: Python, JavaScript, Bash, C++  
 - **Frameworks/Tools**: Django, FastAPI, Next.js, NodeJS, Docker, Kubernetes, Terraform, Ansible  
-- **Cloud & Infra**: AWS, Hetzner, DigitalOcean, ELK Stack  
+- **Cloud & Infra**: AWS, GCP, Hetzner, DigitalOcean, ELK Stack  
 - **Databases**: PostgreSQL, MongoDB, Redis  
 - **Robotics**: Raspberry Pi, Arduino, Embedded Systems  
 
