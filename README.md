@@ -29,6 +29,5 @@ I work at the intersection of **technology, security, and automation** by buildi
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/samuelnnadi/)  
 - 📧 <samuelsobechi@gmail.com>
-- 🌐 [Portfolio](https://samuel.grayspacegh.com)
 
 ---
