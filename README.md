@@ -1,26 +1,27 @@
 # 👋🏾 Hi, I'm Sammy  
 
-🚀 **DevOps & Robotics Engineer** | 💡 **Finance & Security Enthusiast**
+🚀 **DevOps & Platform Engineer** | 💡 **Security & Finance Enthusiast**
 
-I work at the intersection of **technology, security, and automation** by building resilient systems, streamlining developer workflows, and applying robotics principles to solve real-world challenges.
+I work at the intersection of **technology, security, and automation** by building resilient cloud platforms, streamlining developer workflows, and shipping infrastructure that scales from a single service to an entire government platform.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Languages**: Python, JavaScript, Bash, C++  
-- **Frameworks/Tools**: Django, FastAPI, Next.js, NodeJS, Docker, Kubernetes, Terraform, Ansible  
-- **Cloud & Infra**: AWS, GCP, Hetzner, DigitalOcean, ELK Stack  
-- **Databases**: PostgreSQL, MongoDB, Redis  
+- **Languages**: Python, TypeScript/JavaScript, Bash, C++  
+- **Frameworks/Tools**: Docker, Kubernetes, Terraform, ArgoCD, GitHub Actions, Ansible, FastAPI, Next.js, Node.js  
+- **Cloud & Infra**: Azure, AWS, GCP, Hetzner, GitOps, ELK Stack  
+- **Security & Identity**: DevSecOps, OIDC/OAuth2 (Zitadel), KMS, network security, IaC security scanning  
+- **Databases**: PostgreSQL, MySQL, MongoDB, Redis  
 - **Robotics**: Raspberry Pi, Arduino, Embedded Systems  
 
 ---
 
 ## 🎯 Current Focus
 
-- Practicing advanced **CI/CD** and **cloud-native DevSecOps** workflows  
-- Building scalable infrastructures for real-world applications  
-- Exploring robotics projects that merge hardware with intelligent software  
+- Running **GitOps-driven Kubernetes platforms** (ArgoCD, automated image rollouts) in production  
+- Building **secure-by-default cloud infrastructure** with Terraform on AWS & Azure  
+- Evaluating and benchmarking **AI-generated infrastructure code** (IaC-Eval)  
 - Deepening my knowledge of **finance & system design**  
 
 ---
