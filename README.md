@@ -1,6 +1,6 @@
 # 👋🏾 Hi, I'm Sammy  
 
-🚀 **DevOps & Platform Engineer** | 💡 **Security & Finance Enthusiast**
+🚀 **DevOps & Platform Engineer** | 💡 **Security & Robotics Enthusiast**
 
 I work at the intersection of **technology, security, and automation** by building resilient cloud platforms, streamlining developer workflows, and shipping infrastructure that scales from a single service to an entire government platform.
 
