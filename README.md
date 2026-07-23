@@ -28,7 +28,6 @@ I work at the intersection of **technology, security, and automation** by buildi
 
 ## 📫 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/samuelnnadi/)  
-- 📧 <samuelsobechi@gmail.com>
+- 💼 [LinkedIn](https://www.linkedin.com/in/samuelnnadi/)
 
 ---
