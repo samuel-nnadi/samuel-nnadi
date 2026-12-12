@@ -15,7 +15,7 @@ guards it, the alerts that watch it, and the controls that let it reach producti
 - **Secrets**: HashiCorp Vault with External Secrets; no secret lives in a repo
 - **Observability & SRE**: Prometheus, Alertmanager, Loki, Grafana, Tempo, OpenTelemetry, ELK; alert rules with tests and runbooks, routed to the owning team
 - **DevSecOps**: Semgrep, Trivy, SonarQube, SBOMs and dependency auditing in CI; vulnerability remediation; supply-chain hardening (pinned actions, lockfiles, least-privilege tokens)
-- **Release & Change Control**: staged promotion (dev → UAT → prod) with QA sign-off and two-person approval, ISMS-aligned
+- **Release & Change Control**: staged promotion (dev → UAT → prod) with QA sign-off and two-person approval
 - **CI Standards**: reusable GitHub Actions workflows, a shared "golden path" pipeline, and shared backend libraries
 - **Product Engineering**: building and shipping products end to end with FastAPI, Next.js and Node.js
 
